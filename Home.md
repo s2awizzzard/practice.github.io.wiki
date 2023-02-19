@@ -1,0 +1,1 @@
+welcome to school where great minds learn
